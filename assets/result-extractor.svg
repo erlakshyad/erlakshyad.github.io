@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430">
+<rect width="720" height="430" rx="18" fill="#f2f6f2"/><rect x="24" y="24" width="672" height="382" rx="12" fill="#fff" stroke="#d9e4dc"/>
+<text x="58" y="80" font-family="Arial" font-size="24" fill="#294d3a" font-weight="bold">Result Extractor</text><text x="58" y="110" font-family="Arial" font-size="14" fill="#6b7a70">Class result data → structured CSV</text>
+<rect x="58" y="145" width="604" height="54" rx="7" fill="#edf4ee"/><text x="80" y="178" font-family="Arial" font-size="15" fill="#385744">Selected class</text><rect x="490" y="157" width="145" height="30" rx="5" fill="#fff" stroke="#cad9ce"/><text x="510" y="177" font-family="Arial" font-size="13" fill="#627568">Choose class</text>
+<rect x="58" y="222" width="604" height="130" rx="7" fill="#fff" stroke="#dce5de"/><rect x="58" y="222" width="604" height="35" rx="7" fill="#dce9df"/>
+<g font-family="Arial" font-size="13" fill="#385744"><text x="80" y="245">Student</text><text x="310" y="245">Subject</text><text x="490" y="245">Result</text></g>
+<g stroke="#e5ebe6"><path d="M58 289h604M58 322h604"/></g>
+<g font-family="Arial" font-size="13" fill="#627568"><text x="80" y="279">Student 01</text><text x="310" y="279">Course data</text><text x="490" y="279">Extracted</text><text x="80" y="312">Student 02</text><text x="310" y="312">Course data</text><text x="490" y="312">Extracted</text></g>
+<rect x="58" y="370" width="156" height="25" rx="5" fill="#315642"/><text x="78" y="387" font-family="Arial" font-size="12" fill="#fff">Export CSV</text>
+</svg>
